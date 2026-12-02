@@ -1,29 +1,30 @@
-# Ignore list for DesignSpark PCB, a PCB layout tool
-desktop.ini
+# Operating system
+Thumbs.db
+Desktop.ini
+.DS_Store
+$RECYCLE.BIN/
 
-# Backup files
-~*.prj
-~*.sch
-~*.pcb
+# Editors and tools
+.vscode/
+.idea/
+*.swp
+*~
+*.tmp
 
-# Report files
-*.mop
-*Report).txt
+# CAD working and backup files
+*.eprj2-journal
+*.eprj2-wal
+*.eprj2-shm
+*.bak
+*.dwl
+*.dwl2
+_autosave*
+*_backup/
+*.eprj_backup
 
-# Exported images and docs
-*.bmp
-*.png
-*.pdf
+# Secrets and local settings
+.env
+.claude/settings.local.json
 
-# Production files
-*.gmo
-*.gbp
-*.gbs
-*.gbl
-*.drl
-*.gtp
-*.gts
-*.gtl
-*.gto
-
-*.zip
+# Third-party reference documents (kept locally, not redistributed)
+docs/reference/*.pdf

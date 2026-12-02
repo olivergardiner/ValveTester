@@ -1,0 +1,13 @@
+* text=auto
+
+*.md        text eol=lf
+*.schematic text eol=lf
+*.svg       text eol=lf
+*.cir       text eol=lf
+*.py        text eol=lf
+
+*.eprj2     binary
+*.eprj      binary
+*.dxf       binary
+*.png       binary
+*.pdf       binary
